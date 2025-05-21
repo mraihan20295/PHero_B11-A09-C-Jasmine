@@ -1,1 +1,20 @@
 @import "tailwindcss";
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  --color-primary: #fd7015;
+  --color-primary-content: #fff;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap");
+
+:root {
+  font-family: Inter, sans-serif;
+}
+
+.blockContainer {
+  max-width: 1536px;
+  width: 90%;
+  margin-inline: auto;
+}
