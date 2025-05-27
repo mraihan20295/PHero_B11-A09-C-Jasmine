@@ -1,7 +1,12 @@
-import React from "react";
+import React, { use } from "react";
 import { Link, NavLink } from "react-router";
+import { AuthContext } from "../contexts/AuthContext";
+import NavbarProfileDropdown from "./NavbarProfileDropdown";
 
 const Navbar = () => {
+  const { user } = use(AuthContext);
+  console.log(user);
+
   const links = (
     <>
       <li>
@@ -52,10 +57,18 @@ const Navbar = () => {
       </div>
       <div className="navbar-end gap-3 [&_a]:text-base [&_a]:font-normal">
         <a className="btn btn-ghost">Create Event</a>
-        <Link to="/login" className="btn btn-ghost">
-          Login
-        </Link>
-        <a className="btn btn-primary">Sign Up</a>
+        {user ? (
+          <NavbarProfileDropdown />
+        ) : (
+          <div className="flex items-center gap-3">
+            <Link to="/login" className="btn btn-ghost">
+              Login
+            </Link>
+            <Link to="/register" className="btn btn-primary">
+              Sign Up
+            </Link>
+          </div>
+        )}
       </div>
     </div>
   );
