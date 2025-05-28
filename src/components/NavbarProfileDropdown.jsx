@@ -1,4 +1,4 @@
-import { use } from "react";
+import { use, useState } from "react";
 import { AuthContext } from "../contexts/AuthContext";
 import {
   FaChevronDown,
@@ -12,6 +12,7 @@ import { IoMdSettings } from "react-icons/io";
 
 const NavbarProfileDropdown = () => {
   const { user, signOutUser } = use(AuthContext);
+  const [imgSrc, setImgSrc] = useState(user.photoURL || "invalidURL");
   console.log(user.photoURL);
   const handleLogout = () => {
     signOutUser()
@@ -31,15 +32,12 @@ const NavbarProfileDropdown = () => {
       >
         <div className="avatar group relative">
           <div className="w-10 transition-all hover:opacity-70 rounded-full">
-            {user.photoURL ? (
-              <img
-                src={user.photoURL}
-                alt="User Avatar"
-                referrerPolicy="no-referrer"
-              />
-            ) : (
-              <FaUserCircle size={40} />
-            )}
+            <img
+              src={imgSrc}
+              alt="User Avatar"
+              referrerPolicy="no-referrer"
+              onError={() => setImgSrc("blankProfile.svg")}
+            />
           </div>
           <div className="absolute bottom-0 right-0 translate-x-1/10 translate-y-1/10 rounded-full p-0.5 border-2 border-white bg-black group-hover:bg-primary transition-all">
             <FaChevronDown className="text-white" size={10} />
