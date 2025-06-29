@@ -5,7 +5,6 @@ import {
   FaRegCreditCard,
   FaSignOutAlt,
   FaUser,
-  FaUserCircle,
 } from "react-icons/fa";
 import { Link } from "react-router";
 import { IoMdSettings } from "react-icons/io";
@@ -13,7 +12,6 @@ import { IoMdSettings } from "react-icons/io";
 const NavbarProfileDropdown = () => {
   const { user, signOutUser } = use(AuthContext);
   const [imgSrc, setImgSrc] = useState(user.photoURL || "invalidURL");
-  console.log(user.photoURL);
   const handleLogout = () => {
     signOutUser()
       .then(() => {
@@ -36,7 +34,7 @@ const NavbarProfileDropdown = () => {
               src={imgSrc}
               alt="User Avatar"
               referrerPolicy="no-referrer"
-              onError={() => setImgSrc("blankProfile.svg")}
+              onError={() => setImgSrc("../blankProfile.svg")}
             />
           </div>
           <div className="absolute bottom-0 right-0 translate-x-1/10 translate-y-1/10 rounded-full p-0.5 border-2 border-white bg-black group-hover:bg-primary transition-all">
@@ -57,8 +55,8 @@ const NavbarProfileDropdown = () => {
           </p>
         </li>
         <li>
-          <Link className="flex">
-            <IoMdSettings /> Account
+          <Link to="/settings/account" className="flex">
+            <IoMdSettings /> My Profile
           </Link>
         </li>
         <li>

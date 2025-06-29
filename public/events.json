@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "thumbnail": "https://i.postimg.cc/8PXPrCy5/9th-National-English-Carnival-2025.jpg",
+    "name": "9th National English Carnival 2025",
+    "category": "Education",
+    "date": "2025-03-15",
+    "location": "Notre Dame College, Dhaka, Bangladesh",
+    "entryFee": "200",
+    "description": "The 9th National English Carnival 2025 at Notre Dame College, Dhaka, is a prestigious event that brings together students from across the country to celebrate the English language. Participants will engage in debates, quizzes, creative writing, and public speaking competitions, fostering both linguistic skills and confidence. The event aims to inspire a love for English literature and communication, while providing a platform for young talents to showcase their abilities. With workshops, interactive sessions, and cultural performances, the carnival promises a vibrant and enriching experience for all attendees, making it a must-attend for English enthusiasts and aspiring leaders alike."
+  },
+  {
+    "id": 2,
+    "thumbnail": "https://i.postimg.cc/Z50nfN9p/Bangladesh-Space-Olympiad-Season-3.jpg",
+    "name": "Bangladesh Space Olympiad Season 3",
+    "category": "Science",
+    "date": "2025-04-10",
+    "location": "SOS Hermann Gmeiner College Dhaka",
+    "entryFee": "300",
+    "description": "Bangladesh Space Olympiad Season 3 is an exciting science event hosted at SOS Hermann Gmeiner College Dhaka, designed to ignite curiosity about space and astronomy among students. The Olympiad features challenging quizzes, model rocket launches, interactive workshops, and expert talks from leading scientists. Participants will have the opportunity to explore the mysteries of the universe, develop problem-solving skills, and collaborate with like-minded peers. This event encourages scientific thinking and innovation, making it an ideal platform for aspiring astronomers and engineers to expand their knowledge and passion for space exploration in a competitive yet friendly environment."
+  },
+  {
+    "id": 3,
+    "thumbnail": "https://i.postimg.cc/Vk3fDVPP/Duronto-Runners-7-5-K-RUN-2025.jpg",
+    "name": "Duronto Runners 7.5K RUN 2025",
+    "category": "Sports",
+    "date": "2025-07-18",
+    "location": "Hatirjheel, Dhaka",
+    "entryFee": "500",
+    "description": "The Duronto Runners 7.5K RUN 2025 is a thrilling sports event set in the scenic Hatirjheel area of Dhaka. This run is open to participants of all ages and fitness levels, promoting health, wellness, and community spirit. Runners will enjoy a well-organized route, hydration stations, and enthusiastic support from volunteers. The event aims to encourage an active lifestyle and foster camaraderie among fitness enthusiasts. Whether you are a seasoned runner or a beginner, this 7.5K run offers a fantastic opportunity to challenge yourself, make new friends, and experience the vibrant energy of Dhaka’s running community."
+  },
+  {
+    "id": 4,
+    "thumbnail": "https://i.postimg.cc/xdzCQS3d/e-Commerce-Expo-2025.jpg",
+    "name": "e-Commerce Expo 2025",
+    "category": "Business",
+    "date": "2025-05-22",
+    "location": "Bangabandhu International Conference Center (BICC), Dhaka",
+    "entryFee": "150",
+    "description": "The e-Commerce Expo 2025 at BICC, Dhaka, is the premier event for entrepreneurs, business owners, and technology enthusiasts interested in the digital marketplace. The expo will feature keynote speeches from industry leaders, panel discussions, and live demonstrations of the latest e-commerce technologies. Attendees can network with professionals, discover innovative solutions, and gain insights into emerging trends in online business. With opportunities for startups to showcase their products and services, the expo is a hub for learning, collaboration, and growth, making it an essential event for anyone looking to succeed in the rapidly evolving world of e-commerce."
+  },
+  {
+    "id": 5,
+    "thumbnail": "https://i.postimg.cc/52H95MGm/Let-s-Vibe-presents-BUP-Marketing-Night.jpg",
+    "name": "Let's Vibe presents BUP Marketing Night",
+    "category": "Marketing",
+    "date": "2025-06-12",
+    "location": "Hotel Inter Continental Dhaka",
+    "entryFee": "250",
+    "description": "Let's Vibe presents BUP Marketing Night is a dynamic event at Hotel Inter Continental Dhaka, designed for marketing professionals, students, and enthusiasts. The night will feature interactive sessions, case study competitions, and networking opportunities with industry experts. Attendees will gain valuable insights into the latest marketing strategies, digital trends, and branding techniques. The event aims to foster creativity, collaboration, and professional growth, making it an ideal platform for aspiring marketers to learn, connect, and showcase their talents in a vibrant and inspiring atmosphere."
+  },
+  {
+    "id": 6,
+    "thumbnail": "https://i.postimg.cc/X7YYJ5km/Robo-Carnival-2025.jpg",
+    "name": "Robo Carnival 2025",
+    "category": "Tech",
+    "date": "2025-08-05",
+    "location": "BUET, Dhaka, Bangladesh",
+    "entryFee": "350",
+    "description": "Robo Carnival 2025 at BUET, Dhaka, is a celebration of robotics, innovation, and technology. The event will bring together students, engineers, and tech enthusiasts to participate in robotics competitions, workshops, and exhibitions. Attendees will witness cutting-edge robotic creations, learn from industry experts, and engage in hands-on activities. The carnival aims to inspire creativity, problem-solving, and teamwork, providing a platform for young innovators to showcase their skills and ideas. Whether you are a robotics enthusiast or simply curious about technology, Robo Carnival 2025 promises an exciting and educational experience."
+  }
+]

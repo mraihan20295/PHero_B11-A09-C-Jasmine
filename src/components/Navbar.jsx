@@ -5,7 +5,6 @@ import NavbarProfileDropdown from "./NavbarProfileDropdown";
 
 const Navbar = () => {
   const { user } = use(AuthContext);
-  console.log(user);
 
   const links = (
     <>
@@ -46,8 +45,8 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <Link className="">
-          <img src="/LogoNoBgColor.png" alt="" />
+        <Link to={""}>
+          <img src="../../../LogoNoBgColor.png" alt="" />
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">

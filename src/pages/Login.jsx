@@ -84,7 +84,7 @@ const Login = () => {
               <button
                 type="button"
                 onClick={() => setIsPasswordVisible(!isPasswordVisible)}
-                className="absolute right-3 top-1/2 -translate-y-1/2 mt-0.5 cursor-pointer"
+                className="absolute z-50 right-3 top-1/2 -translate-y-1/2 mt-0.5 cursor-pointer"
               >
                 <div
                   className="tooltip"
