@@ -1,10 +1,11 @@
 import { use, useEffect, useState } from "react";
 import { FaGithub, FaGoogle, FaRegEye, FaRegEyeSlash } from "react-icons/fa6";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { AuthContext } from "../contexts/AuthContext";
 
 const Login = () => {
   const { signInUser, googleSignIn, user } = use(AuthContext);
+  const location = useLocation();
   const navigate = useNavigate();
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
   const [loading, setLoading] = useState(false);
@@ -18,7 +19,7 @@ const Login = () => {
     signInUser(email, password)
       .then((userCredential) => {
         setLoading(false);
-        navigate("/");
+        navigate(`${location.state || "/"}`);
       })
       .catch((error) => {
         console.error("Error signing in:", error);
@@ -29,7 +30,7 @@ const Login = () => {
     googleSignIn()
       .then((userCredential) => {
         console.log("Google Sign In Successful", userCredential);
-        navigate("/");
+        navigate(`${location.state || "/"}`);
       })
       .catch((error) => {
         console.error("Error signing in with Google:", error);
